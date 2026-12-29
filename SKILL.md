@@ -1,5 +1,3 @@
-File: SKILL.md
-
 ---
 name: "python-to-rust-migration"
 description: "Convert a Python app to Rust with identical behaviour. Use whenever asked to port, rewrite or migrate Python files or projects to Rust, or to speed up a Python app using Rust."
